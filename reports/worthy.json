@@ -1,0 +1,50 @@
+{
+  "site": "https://cuci.permadani.co.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/berita/",
+      "score": 89
+    },
+    {
+      "url": "/category/laundry/",
+      "score": 89
+    },
+    {
+      "url": "/hotel/",
+      "score": 94
+    },
+    {
+      "url": "/kantor/",
+      "score": 87
+    },
+    {
+      "url": "/kereta/",
+      "score": 94
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 89
+    },
+    {
+      "url": "/laundry-karpet/",
+      "score": 94
+    },
+    {
+      "url": "/masjid/",
+      "score": 94
+    },
+    {
+      "url": "/mobil/",
+      "score": 94
+    },
+    {
+      "url": "/rumah/",
+      "score": 90
+    },
+    {
+      "url": "/tentang-kami/",
+      "score": 94
+    }
+  ]
+}
